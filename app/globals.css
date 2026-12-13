@@ -47,7 +47,6 @@ html {
 }
 
 body {
-  min-width: 320px;
   margin: 0;
   background:
     linear-gradient(180deg, var(--background-elevated) 0%, var(--background) 38rem, var(--background) 100%);

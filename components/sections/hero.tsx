@@ -1,12 +1,8 @@
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
 import { ProfilePhoto } from "@/components/sections/profile-photo";
-import { existsSync } from "node:fs";
-import { join } from "node:path";
 
 export function Hero() {
-  const hasResume = existsSync(join(process.cwd(), "public/resume.pdf"));
-
   return (
     <section
       id="top"
@@ -50,36 +46,16 @@ export function Hero() {
 
         <div className="mt-9 flex flex-col gap-3 sm:flex-row lg:col-start-1 lg:row-start-6 lg:mt-8">
           <Button href="#projects">Explore Projects</Button>
-          <span
-            className="inline-flex min-h-12 cursor-not-allowed items-center justify-center rounded-lg border border-white/12 bg-white/[0.035] px-5 text-sm font-semibold text-slate-300"
-            title="Public email address not configured"
-            aria-label="Contact Me, public email address not configured"
-          >
-            Contact Me
-          </span>
         </div>
 
-        {hasResume ? (
-          <a
-            href="/resume.pdf"
-            download
-            className="mt-5 inline-flex min-h-11 items-center gap-2 rounded-md border border-white/10 px-4 text-sm font-semibold text-slate-300 transition-colors hover:border-accent/30 hover:text-accent lg:col-start-1 lg:row-start-7"
-          >
-            Download Resume
-            <span aria-hidden="true">↓</span>
-          </a>
-        ) : (
-          <div className="mt-5 flex items-center gap-3 text-xs text-slate-500 lg:col-start-1 lg:row-start-7">
-            <span className="h-px w-6 bg-white/10" aria-hidden="true" />
-            <span>Resume PDF</span>
-            <span
-              className="rounded border border-white/[0.08] px-2 py-1 font-mono text-[10px] uppercase tracking-[0.12em]"
-              title="Place the real resume at public/resume.pdf"
-            >
-              coming soon
-            </span>
-          </div>
-        )}
+        <Button
+          href="/documents/Arghya-Mahajan-Resume.pdf"
+          download="Arghya-Mahajan-Resume.pdf"
+          variant="secondary"
+          className="mt-5 lg:col-start-1 lg:row-start-7"
+        >
+          Download Resume <span aria-hidden="true" className="ml-2">↓</span>
+        </Button>
 
         <div className="mx-auto mt-12 h-auto w-full max-w-[390px] lg:relative lg:col-start-2 lg:row-start-1 lg:row-span-7 lg:m-0 lg:h-0 lg:w-[390px] lg:max-w-none lg:self-center">
           <div className="w-full lg:absolute lg:left-0 lg:top-1/2 lg:w-[390px] lg:-translate-y-1/2">

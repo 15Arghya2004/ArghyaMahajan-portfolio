@@ -4,6 +4,7 @@ import { About } from "@/components/sections/about";
 import { Skills } from "@/components/sections/skills";
 import { Projects } from "@/components/sections/projects";
 import { Experience } from "@/components/sections/experience";
+import { Resume } from "@/components/sections/resume";
 import { Qualifications, Contact } from "@/components/sections/qualifications";
 
 export default function Home() {
@@ -16,6 +17,7 @@ export default function Home() {
         <Skills />
         <Projects />
         <Experience />
+        <Resume />
         <Qualifications />
         <Contact />
       </main>

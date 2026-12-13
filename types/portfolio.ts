@@ -17,6 +17,12 @@ export type ProjectKind =
 
 export type ProjectClassification = "Featured" | "Supporting";
 
+export type SkillCategory = {
+  index: string;
+  title: string;
+  skills: readonly string[];
+};
+
 export type TechnologyCategory =
   | "Language"
   | "Framework"

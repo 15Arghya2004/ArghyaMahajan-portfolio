@@ -8,6 +8,7 @@ const navigation = [
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
   { label: "Experience", href: "#experience" },
+  { label: "Resume", href: "#resume" },
   { label: "Credentials", href: "#qualifications" },
   { label: "Contact", href: "#contact" },
 ];
@@ -17,7 +18,7 @@ export function Navbar() {
 
   useEffect(() => {
     const closeOnDesktop = () => {
-      if (window.innerWidth >= 768) setIsOpen(false);
+      if (window.innerWidth >= 1024) setIsOpen(false);
     };
 
     const closeOnEscape = (event: KeyboardEvent) => {
@@ -41,7 +42,7 @@ export function Navbar() {
         >
           <a
             href="#top"
-            className="flex shrink-0 items-center gap-3 text-sm font-semibold tracking-tight text-white"
+            className="flex min-h-11 shrink-0 items-center gap-3 text-sm font-semibold tracking-tight text-white"
             aria-label="Arghya Mahajan, back to top"
           >
             <span className="flex size-9 items-center justify-center rounded-md border border-accent/25 bg-accent/[0.07] font-mono text-xs text-accent">
@@ -50,12 +51,12 @@ export function Navbar() {
             <span className="hidden sm:inline">Arghya Mahajan</span>
           </a>
 
-          <div className="ml-auto hidden items-center gap-4 md:flex xl:gap-7">
+          <div className="ml-auto hidden items-center gap-4 lg:flex xl:gap-7">
             {navigation.map((item) => (
               <a
                 key={item.label}
                 href={item.href}
-                className="text-sm text-slate-400 transition-colors hover:text-white"
+                className="inline-flex min-h-11 items-center text-sm text-slate-400 transition-colors hover:text-white"
               >
                 {item.label}
               </a>
@@ -63,13 +64,13 @@ export function Navbar() {
           </div>
 
           <span
-            className="ml-5 hidden items-center gap-3 md:flex"
+            className="ml-5 hidden items-center gap-3 lg:flex"
           >
             <a
               href="https://github.com/15Arghya2004"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm font-medium text-slate-400 transition-colors hover:text-accent"
+              className="inline-flex min-h-11 items-center text-sm font-medium text-slate-400 transition-colors hover:text-accent"
               aria-label="Arghya Mahajan on GitHub (opens in a new tab)"
             >
               GitHub
@@ -78,7 +79,7 @@ export function Navbar() {
               href="https://www.linkedin.com/in/arghya-mahajan/"
               target="_blank"
               rel="noopener noreferrer"
-              className="min-h-10 shrink-0 items-center justify-center rounded-md border border-accent/30 bg-accent/[0.07] px-4 text-sm font-semibold text-accent transition-colors hover:border-accent/50 md:inline-flex"
+              className="min-h-11 shrink-0 items-center justify-center rounded-md border border-accent/30 bg-accent/[0.07] px-4 text-sm font-semibold text-accent transition-colors hover:border-accent/50 lg:inline-flex"
               aria-label="Arghya Mahajan on LinkedIn (opens in a new tab)"
             >
               LinkedIn
@@ -87,7 +88,7 @@ export function Navbar() {
 
           <button
             type="button"
-            className="flex size-11 items-center justify-center rounded-md border border-white/10 text-slate-200 md:hidden"
+            className="flex size-11 items-center justify-center rounded-md border border-white/10 text-slate-200 lg:hidden"
             aria-expanded={isOpen}
             aria-controls="mobile-navigation"
             aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
@@ -116,7 +117,7 @@ export function Navbar() {
         <div
           id="mobile-navigation"
           hidden={!isOpen}
-          className={`overflow-hidden border-t border-white/[0.07] md:hidden ${
+          className={`overflow-hidden border-t border-white/[0.07] lg:hidden ${
             isOpen ? "max-h-96 pb-5" : "max-h-0"
           } transition-[max-height,padding] duration-300`}
         >

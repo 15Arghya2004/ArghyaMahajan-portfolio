@@ -1,4 +1,112 @@
-import type { Project } from "@/types/portfolio";
+import type { Project, SkillCategory } from "@/types/portfolio";
+
+export const skillCategories: readonly SkillCategory[] = [
+  {
+    index: "01",
+    title: "Programming",
+    skills: ["Python", "C", "C++", "JavaScript", "TypeScript"],
+  },
+  {
+    index: "02",
+    title: "Backend & APIs",
+    skills: ["FastAPI", "REST APIs", "AsyncIO"],
+  },
+  {
+    index: "03",
+    title: "Security Engineering",
+    skills: [
+      "Wazuh",
+      "Suricata",
+      "Nmap",
+      "OpenSSL",
+      "Sysmon",
+      "File Integrity Monitoring",
+      "Security Monitoring",
+      "Detection Engineering",
+    ],
+  },
+  {
+    index: "04",
+    title: "Infrastructure & Cloud",
+    skills: ["Docker", "AWS", "Linux", "Terraform"],
+  },
+  {
+    index: "05",
+    title: "Engineering & Testing",
+    skills: ["Git", "GitHub Actions", "Pytest", "Semgrep", "Checkov"],
+  },
+  {
+    index: "06",
+    title: "SOC Operations & SIEM",
+    skills: [
+      "SOC Operations",
+      "Alert Triage",
+      "Incident Response",
+      "Splunk",
+      "ELK Stack",
+      "Security Log Analysis",
+      "Syslog",
+      "Windows Event Logs",
+      "Jira",
+    ],
+  },
+  {
+    index: "07",
+    title: "Network Security & Traffic Analysis",
+    skills: [
+      "Network Protocol Analysis",
+      "Network Traffic Analysis",
+      "PCAP Investigation",
+      "Wireshark",
+      "Suricata IDS",
+    ],
+  },
+  {
+    index: "08",
+    title: "Threat Intelligence & Phishing Investigation",
+    skills: [
+      "OSINT",
+      "Information Gathering",
+      "Phishing Investigation",
+      "Email Forensics",
+      "Email Analysis",
+      "Cyber Kill Chain",
+      "Attack Lifecycle Analysis",
+      "APT Investigation",
+      "Ransomware Investigation",
+      "Brute-Force Investigation",
+    ],
+  },
+  {
+    index: "09",
+    title: "Digital Forensics & Incident Response",
+    skills: [
+      "DFIR",
+      "Volatile and Non-Volatile Evidence Acquisition",
+      "Linux Incident Investigation",
+      "Windows Incident Investigation",
+      "Memory Forensics",
+      "Volatility",
+      "Disk Forensics",
+      "Autopsy",
+      "FTK Imager",
+      "Insider Threat Investigation",
+      "C2 Investigation",
+    ],
+  },
+  {
+    index: "10",
+    title: "Security Architecture & Data Protection",
+    skills: [
+      "CIA Triad",
+      "Zero Trust Architecture",
+      "Principle of Least Privilege (PoLP)",
+      "Defence-in-Depth",
+      "Information Security Principles",
+      "Data Security Strategies",
+    ],
+  },
+] as const;
 
 export const projects: readonly Project[] = [
   {
